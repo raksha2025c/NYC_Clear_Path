@@ -1,0 +1,15 @@
+{
+  "filename": "photo_20250810_224041_8893e8b1.jpg",
+  "original_filename": "photo-2025-08-11T02-40-41-355Z.jpg",
+  "size": 37928,
+  "upload_timestamp": "2025-08-10T22:40:41.772771",
+  "capture_timestamp": "2025-08-11T02:40:41.356Z",
+  "location_status": "granted",
+  "gps_data": {
+    "latitude": 40.8027136,
+    "longitude": -73.97376,
+    "accuracy": 1003.2872577968681,
+    "gps_timestamp": "2025-08-11T02:39:04.565Z",
+    "location_status": "granted"
+  }
+}
